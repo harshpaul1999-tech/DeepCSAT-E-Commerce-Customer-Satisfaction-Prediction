@@ -19,6 +19,15 @@ The model estimates satisfaction **after a support response and before survey fe
 
 The model excludes survey response date and customer remarks because they may arrive after the outcome or encode it directly. It excludes identifiers and individual employee names to reduce memorization. Sparse order, city, and product fields and the nearly always missing handling-time field are omitted. Permutation importance and group summaries describe associations, not causal effects.
 
+## GitHub and Colab links
+
+Repository: https://github.com/harshpaul1999-tech/DeepCSAT-E-Commerce-Customer-Satisfaction-Prediction
+
+Open the notebooks directly in Google Colab:
+
+- Training and evaluation: https://colab.research.google.com/github/harshpaul1999-tech/DeepCSAT-E-Commerce-Customer-Satisfaction-Prediction/blob/main/DeepCSAT_E_Commerce_Customer_Satisfaction_Score_Prediction.ipynb
+- Prediction: https://colab.research.google.com/github/harshpaul1999-tech/DeepCSAT-E-Commerce-Customer-Satisfaction-Prediction/blob/main/DeepCSAT_Customer_Satisfaction_Prediction_Colab.ipynb
+
 ## Run the training notebook
 
 Requirements: Python 3.10 or newer, pandas, NumPy, scikit-learn, TensorFlow, matplotlib, seaborn, joblib, and Jupyter. Install them with:
