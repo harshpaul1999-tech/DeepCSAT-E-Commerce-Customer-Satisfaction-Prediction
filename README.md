@@ -21,11 +21,11 @@ The model excludes survey response date and customer remarks because they may ar
 
 ## Run the training notebook
 
-Requirements: Python 3.10 or newer, pandas, NumPy, scikit-learn, TensorFlow, matplotlib, seaborn, and joblib. Install them with:
+Requirements: Python 3.10 or newer, pandas, NumPy, scikit-learn, TensorFlow, matplotlib, seaborn, joblib, and Jupyter. Install them with:
 
-    python -m pip install pandas numpy scikit-learn tensorflow matplotlib seaborn joblib
+    python -m pip install pandas numpy scikit-learn tensorflow matplotlib seaborn joblib jupyter
 
-Open the training notebook in Colab and upload the included CSV when prompted, or run it locally from this repository. Execute cells top to bottom. Preprocessing is fitted on the training split only. A stratified 80/20 holdout is used; class weights, early stopping, and learning-rate reduction address class imbalance and training convergence.
+Open the training notebook in Colab and upload the included CSV when prompted. To run locally, start Jupyter from this repository with `jupyter notebook`, open the training notebook, and execute cells top to bottom. Preprocessing is fitted on the training split only. A stratified 80/20 holdout is used; class weights, early stopping, and learning-rate reduction address class imbalance and training convergence.
 
 Evaluation includes accuracy, balanced accuracy, macro and weighted F1, mean absolute error, quadratic weighted kappa, per-class precision/recall, a confusion matrix, and comparison with an always-majority baseline. Held-out permutation importance and grouped service summaries support interpretation. Results are produced by running the notebook; no unrun performance claims are presented here.
 
